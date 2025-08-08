@@ -1,0 +1,19 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Send Money</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-item>
+    <ion-label position="floating">To (username)</ion-label>
+    <ion-input [(ngModel)]="toUser" name="toUser" required></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Amount</ion-label>
+    <ion-input [(ngModel)]="amount" name="amount" type="number" required></ion-input>
+  </ion-item>
+
+  <ion-button expand="block" (click)="sendMoney()">Send</ion-button>
+</ion-content>

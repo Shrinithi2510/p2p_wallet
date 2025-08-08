@@ -1,0 +1,18 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Transaction History</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-list>
+    <ion-item *ngFor="let t of transactions">
+      <ion-label>
+        <h2>{{ t.sender === (localStorage.getItem('username') || '') ? 'Sent' : 'Received' }} ₹{{ t.amount }}</h2>
+        <p>From: {{ t.sender }}</p>
+        <p>To: {{ t.receiver }}</p>
+        <p>Date: {{ t.timestamp | date: 'short' }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>
